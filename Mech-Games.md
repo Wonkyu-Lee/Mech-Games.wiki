@@ -24,6 +24,14 @@
   - [Youtube](https://www.youtube.com/watch?v=9ngWb7Y2qDo)
 
 ## Genocide 2
-* 개발사: 1991.12.07
-* 출시년도:
+* 개발사: Bits Studio Ltd.
+* 출시년도: 1991.12.07
 * 참고
+
+## 불기둥 크레센츠
+* 참고
+  - [나무위키](https://namu.wiki/w/%EB%B6%88%EA%B8%B0%EB%91%A5%20%ED%81%AC%EB%A0%88%EC%84%BC%EC%B8%A0)
+
+## Spriggan Mark 2
+* 참고
+  - [Hardcore Gaming 101](http://www.hardcoregaming101.net/spriggan-mark-2/)
