@@ -31,7 +31,7 @@
 ## 불기둥 크레센츠
 * 참고
   - [나무위키](https://namu.wiki/w/%EB%B6%88%EA%B8%B0%EB%91%A5%20%ED%81%AC%EB%A0%88%EC%84%BC%EC%B8%A0)
-
+  - [Youtube](https://www.youtube.com/watch?v=OmuWIGlRo0A)
 ## Spriggan Mark 2
 * 참고
   - [Hardcore Gaming 101](http://www.hardcoregaming101.net/spriggan-mark-2/)
